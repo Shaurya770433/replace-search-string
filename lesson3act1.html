@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Javascript in Detail</title>
+    </head>
+    <body>
+        
+        <h2 id="hello"></h2>
+        <h2 id="hello1"></h2>
+        <h2 id="hello2"></h2>
+        
+        <script>
+
+          var text = "I like watching Games"
+
+          var search = text.search("playing")
+          document.getElementById("hello").innerHTML = search
+
+           var replace = text.replace("Games", "Movies")
+          document.getElementById("hello1").innerHTML = replace
+
+           var x = 39
+           var y = 20
+           var space = String(x) + " " + String(y)
+          document.getElementById("hello2").innerHTML = space 
+            
+        </script>
+    </body>
+</html>
